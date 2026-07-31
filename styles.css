@@ -5,9 +5,11 @@ body {
     background: linear-gradient(90deg,rgba(15, 76, 92, 1) 0%, rgba(154, 3, 30, 1) 50%, rgba(95, 15, 64, 1) 100%);
 }
 
+
 html {
   scroll-behavior: smooth;
 }
+
 
 .header {
     display: flex;
@@ -21,19 +23,22 @@ html {
     font-family: OCR A Std, monospace;
     font-size: 33px;
     padding-left: 7%;
-    border: rgb(85, 0, 28) solid 5px; 
+    border: rgb(85, 0, 28) solid 5px;
     height: 75px;
 }
+
 
 .header a {
     color: #E0FFFF;
     text-decoration: none;
 }
 
+
 .header img{
     width: 50px;
     height: 50px;
 }
+
 
 .headerbuttons {
     display: flex;
@@ -44,15 +49,19 @@ html {
     text-align: center;
     align-items: center;
 
+
 }
+
 
 .header a, .header img {
     transition: transform 0.2s ease, box-shadow 0.2s ease, text-shadow 0.2s ease, drop-shadow 0.2s ease;
 }
 
+
 .header a {
     display: inline-block;
 }
+
 
 .header a:not(:has(img)):hover, .header a:not(:has(img)):hover::after {
     display: inline;
@@ -62,10 +71,12 @@ html {
     content: "!!!";
 }
 
+
 .header img:hover{
     filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.4));
     transform: translateY(-3px);
 }
+
 
 #search {
     align-self: center;
@@ -74,20 +85,24 @@ html {
     align-items: center;
 }
 
+
 #search input[type='text'] {
     font-size: 20px;
-    border: rgb(85, 0, 28) solid 5px; 
+    border: rgb(85, 0, 28) solid 5px;
     border-radius: 5px;
     padding: 7px 75px 7px 7px;
 
+
 }
+
 
 #search button {
     font-size: 15px;
-    border: rgb(85, 0, 28) solid 5px; 
+    border: rgb(85, 0, 28) solid 5px;
     border-radius: 5px;
     height: 35px;
 }
+
 
 #games {
     display: flex;
@@ -96,12 +111,14 @@ html {
     margin: 2% 5% 2% 5%;
 }
 
+
 .game.one {
     display: flex;
     gap: 40px;
     text-align: center;
     justify-content: space-between;
 }
+
 
 .game.two {
     display: flex;
@@ -111,6 +128,7 @@ html {
     justify-content: space-between;
 }
 
+
 .game.one a{
     background-color: #E36414;
     padding: 20px;
@@ -118,19 +136,23 @@ html {
     border: rgb(85, 0, 28) solid 7px;
 }
 
+
 .game a, button{
- transition: transform 0.2s ease, box-shadow 0.2s ease;   
+ transition: transform 0.2s ease, box-shadow 0.2s ease;  
 }
+
 
 button:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 
+
 .game a:hover{
     transform: translateY(-3px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
-} 
+}
+
 
 .game.one p {
     flex: 1 1 0;
@@ -145,12 +167,14 @@ button:hover {
     font-size: x-large;
 }
 
+
 .game.two a{
     background-color: #FB8B24;
     padding: 20px;
     border-radius: 15px;
     border: rgb(85, 0, 28) solid 7px;
 }
+
 
 .game.two p {
     flex: 1 1 0;

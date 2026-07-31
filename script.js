@@ -2,6 +2,7 @@ const searchbar = document.querySelector('#search input');
 const srchbutton = document.querySelector('#search button');
 const games = document.querySelectorAll('.game');
 
+
 srchbutton.onclick = (event) => {
     event.preventDefault();
     for (const game of games) {
